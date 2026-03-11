@@ -1,0 +1,1 @@
+worker: python casino_v4_bot.py
